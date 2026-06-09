@@ -1,4 +1,4 @@
-# Creating ec2 instnace using Amzaon Linux image.
+# Creating ec2 instnace using Amazon Linux image.
 ```
 terraform init -reconfigure
 ```
